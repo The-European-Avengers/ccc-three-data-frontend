@@ -7,4 +7,4 @@ A Remix + Vite + Tailwind app that talks to the backend at `API_ADDRESS`. On Clo
 **Run locally:** `cp .env.example .env`, then run `npm install && npm run dev`.
 **Container:** `docker build -t frontend .`
 
-Related repos: [backend](https://github.com/ArtemZiablov/ccc-three-data-backend) · [terraform](https://github.com/ArtemZiablov/ccc-three-data-terraform)
+Related repos: [backend](https://github.com/The-European-Avengers/ccc-three-data-backend) · [terraform](https://github.com/The-European-Avengers/ccc-three-data-terraform)
